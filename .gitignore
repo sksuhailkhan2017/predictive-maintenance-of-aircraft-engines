@@ -1,0 +1,25 @@
+# data never goes into git
+data/
+*.h5
+*.parquet
+*.csv
+*.zip
+!docs/**/*.csv
+
+# secrets and local config
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# notebooks
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

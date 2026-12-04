@@ -1,0 +1,95 @@
+﻿name: pm-engines
+
+services:
+  namenode:
+    image: apache/hadoop:3.4.3
+    container_name: pm-namenode
+    hostname: namenode
+    restart: unless-stopped
+    stop_grace_period: 30s
+    command: >
+      bash -c "if [ ! -f /tmp/hadoop-hadoop/dfs/name/current/VERSION ]; then
+      hdfs namenode -format -force -nonInteractive; fi;
+      exec hdfs namenode"
+    ports: ["9870:9870", "8020:8020"]
+    env_file: ./hadoop.env
+    mem_limit: 1g
+    volumes:
+      - namenode-data:/tmp
+      - ${DATA_DIR}:/data:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9870"]
+      interval: 5s
+      retries: 30
+      start_period: 30s
+
+  datanode:
+    image: apache/hadoop:3.4.3
+    container_name: pm-datanode
+    hostname: datanode
+    restart: unless-stopped
+    stop_grace_period: 30s
+    command: ["hdfs", "datanode"]
+    ports: ["9864:9864"]
+    env_file: ./hadoop.env
+    mem_limit: 1g
+    volumes:
+      - datanode-data:/tmp
+    depends_on:
+      namenode: { condition: service_healthy }
+
+  spark-master:
+    build: ./spark
+    image: pm-spark:3.5.9
+    container_name: pm-spark-master
+    hostname: spark-master
+    restart: unless-stopped
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master"]
+    ports: ["18080:8080", "7077:7077", "4040:4040"]
+    environment: [SPARK_PUBLIC_DNS=localhost]
+    mem_limit: 2g
+    volumes: &spark-volumes
+      - ..:/opt/project
+      - ./jars:/opt/spark/extra-jars:ro
+      - ./spark-defaults.conf:/opt/spark/conf/spark-defaults.conf:ro
+      - ${DATA_DIR}:/data:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:8080 || exit 1"]
+      interval: 5s
+      retries: 30
+    depends_on:
+      namenode: { condition: service_healthy }
+
+  spark-worker:
+    image: pm-spark:3.5.9
+    container_name: pm-spark-worker
+    hostname: spark-worker
+    restart: unless-stopped
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077"]
+    ports: ["18081:8081"]
+    environment: [SPARK_WORKER_CORES=3, SPARK_WORKER_MEMORY=3g, SPARK_PUBLIC_DNS=localhost]
+    mem_limit: 3500m
+    volumes: *spark-volumes
+    depends_on:
+      spark-master: { condition: service_healthy }
+
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: pm-neo4j
+    hostname: neo4j
+    profiles: ["graph"]
+    restart: unless-stopped
+    ports: ["17474:7474", "17687:7687"]
+    environment:
+      - NEO4J_AUTH=neo4j/${NEO4J_PASSWORD}
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_server_memory_heap_max__size=1G
+      - NEO4J_server_memory_pagecache_size=256m
+    mem_limit: 2g
+    volumes:
+      - neo4j-data:/data
+
+volumes:
+  namenode-data:
+  datanode-data:
+  neo4j-data:

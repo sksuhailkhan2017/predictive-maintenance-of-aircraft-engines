@@ -13,10 +13,11 @@ services:
       exec hdfs namenode"
     ports: ["9870:9870", "8020:8020"]
     env_file: ./hadoop.env
-    mem_limit: 1g
+    mem_limit: 2g
     volumes:
       - namenode-data:/tmp
       - ${DATA_DIR}:/data:ro
+      - ..:/opt/project:ro
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:9870"]
       interval: 5s

@@ -1,0 +1,57 @@
+subset	sensor	sensor_name	method	engines	pct_engines_alarmed	median_lead_cycles
+FD002	sensor_11	Ps30 HPC static pressure	raw	260	0.0	
+FD002	sensor_11	Ps30 HPC static pressure	normalised	260	100.0	39.0
+FD002	sensor_12	phi fuel flow / Ps30	raw	260	0.0	
+FD002	sensor_12	phi fuel flow / Ps30	normalised	260	57.7	11.0
+FD002	sensor_13	NRf corrected fan speed	raw	260	1.2	57.0
+FD002	sensor_13	NRf corrected fan speed	normalised	260	66.5	34.0
+FD002	sensor_14	NRc corrected core speed	raw	260	0.4	241.0
+FD002	sensor_14	NRc corrected core speed	normalised	260	73.5	47.0
+FD002	sensor_15	BPR bypass ratio	raw	260	0.0	
+FD002	sensor_15	BPR bypass ratio	normalised	260	99.6	27.0
+FD002	sensor_17	htBleed bleed enthalpy	raw	260	0.0	
+FD002	sensor_17	htBleed bleed enthalpy	normalised	260	80.4	12.0
+FD002	sensor_2	T24 LPC outlet temp	raw	260	0.0	
+FD002	sensor_2	T24 LPC outlet temp	normalised	260	73.1	13.0
+FD002	sensor_20	W31 HPT coolant bleed	raw	260	0.0	
+FD002	sensor_20	W31 HPT coolant bleed	normalised	260	24.6	4.0
+FD002	sensor_21	W32 LPT coolant bleed	raw	260	0.0	
+FD002	sensor_21	W32 LPT coolant bleed	normalised	260	21.5	7.0
+FD002	sensor_3	T30 HPC outlet temp	raw	260	0.0	
+FD002	sensor_3	T30 HPC outlet temp	normalised	260	68.1	10.0
+FD002	sensor_4	T50 LPT outlet temp	raw	260	0.0	
+FD002	sensor_4	T50 LPT outlet temp	normalised	260	99.2	27.0
+FD002	sensor_7	P30 HPC outlet pressure	raw	260	0.0	
+FD002	sensor_7	P30 HPC outlet pressure	normalised	260	43.5	10.0
+FD002	sensor_8	Nf fan speed	raw	260	0.0	
+FD002	sensor_8	Nf fan speed	normalised	260	65.8	35.0
+FD002	sensor_9	Nc core speed	raw	260	0.0	
+FD002	sensor_9	Nc core speed	normalised	260	63.5	58.0
+FD004	sensor_11	Ps30 HPC static pressure	raw	249	0.0	
+FD004	sensor_11	Ps30 HPC static pressure	normalised	249	100.0	45.0
+FD004	sensor_12	phi fuel flow / Ps30	raw	249	0.0	
+FD004	sensor_12	phi fuel flow / Ps30	normalised	249	63.9	73.0
+FD004	sensor_13	NRf corrected fan speed	raw	249	0.4	57.0
+FD004	sensor_13	NRf corrected fan speed	normalised	249	76.3	60.0
+FD004	sensor_14	NRc corrected core speed	raw	249	0.0	
+FD004	sensor_14	NRc corrected core speed	normalised	249	83.9	76.0
+FD004	sensor_15	BPR bypass ratio	raw	249	0.0	
+FD004	sensor_15	BPR bypass ratio	normalised	249	99.6	42.0
+FD004	sensor_17	htBleed bleed enthalpy	raw	249	0.0	
+FD004	sensor_17	htBleed bleed enthalpy	normalised	249	86.3	19.0
+FD004	sensor_2	T24 LPC outlet temp	raw	249	0.0	
+FD004	sensor_2	T24 LPC outlet temp	normalised	249	61.4	12.0
+FD004	sensor_20	W31 HPT coolant bleed	raw	249	0.0	
+FD004	sensor_20	W31 HPT coolant bleed	normalised	249	36.5	9.0
+FD004	sensor_21	W32 LPT coolant bleed	raw	249	0.0	
+FD004	sensor_21	W32 LPT coolant bleed	normalised	249	40.2	10.0
+FD004	sensor_3	T30 HPC outlet temp	raw	249	0.0	
+FD004	sensor_3	T30 HPC outlet temp	normalised	249	75.9	17.0
+FD004	sensor_4	T50 LPT outlet temp	raw	249	0.0	
+FD004	sensor_4	T50 LPT outlet temp	normalised	249	99.6	32.0
+FD004	sensor_7	P30 HPC outlet pressure	raw	249	0.0	
+FD004	sensor_7	P30 HPC outlet pressure	normalised	249	53.0	74.0
+FD004	sensor_8	Nf fan speed	raw	249	0.0	
+FD004	sensor_8	Nf fan speed	normalised	249	76.3	59.0
+FD004	sensor_9	Nc core speed	raw	249	0.0	
+FD004	sensor_9	Nc core speed	normalised	249	79.9	73.0

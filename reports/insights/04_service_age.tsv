@@ -1,0 +1,7 @@
+engine_section	reports	reports_with_hours	p25_part_hours	median_part_hours	p75_part_hours	median_aircraft_hours
+turbine	2072	948	1007.0	3129.0	18010.0	17992.0
+combustor	299	105	1486.0	4180.0	15155.0	12823.0
+other_engine	62941	16270	952.0	6899.0	24849.0	27726.0
+compressor	3192	952	2069.0	8976.0	29832.0	36404.0
+fan	836	152	5930.0	19321.0	31519.0	30689.0
+inlet	1182	130	15711.0	30271.0	42341.0	34186.0

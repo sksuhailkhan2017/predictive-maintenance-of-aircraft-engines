@@ -1,0 +1,84 @@
+section	nature_code	nature	reports
+combustor	J	Warning indication	6
+combustor	R	Partial RPM or power loss	6
+combustor	M	Over temperature	4
+combustor	O	Other	4
+combustor	E	Vibration or buffet	2
+combustor	X	Engine flameout	2
+combustor	Y	Engine stoppage	2
+combustor	B	Smoke, fumes, odors, or sparks	1
+combustor	C	Foreign object damage	1
+combustor	W	Inadequate quality control	1
+compressor	R	Partial RPM or power loss	300
+compressor	E	Vibration or buffet	97
+compressor	C	Foreign object damage	89
+compressor	J	Warning indication	56
+compressor	B	Smoke, fumes, odors, or sparks	40
+compressor	O	Other	31
+compressor	Y	Engine stoppage	30
+compressor	K	Fluid loss	14
+compressor	X	Engine flameout	14
+compressor	M	Over temperature	10
+compressor	A	Flame or fire	3
+compressor	D	In-flight separation	3
+compressor	F	Flight controls affected	3
+compressor	N	False warning	1
+fan	E	Vibration or buffet	73
+fan	C	Foreign object damage	37
+fan	O	Other	5
+fan	R	Partial RPM or power loss	4
+fan	J	Warning indication	3
+fan	B	Smoke, fumes, odors, or sparks	1
+fan	K	Fluid loss	1
+fan	W	Inadequate quality control	1
+fan	Y	Engine stoppage	1
+fan	Z	Significant failure report	1
+inlet	C	Foreign object damage	15
+inlet	E	Vibration or buffet	15
+inlet	J	Warning indication	9
+inlet	R	Partial RPM or power loss	9
+inlet	O	Other	8
+inlet	K	Fluid loss	2
+inlet	M	Over temperature	2
+inlet	B	Smoke, fumes, odors, or sparks	1
+inlet	D	In-flight separation	1
+inlet	F	Flight controls affected	1
+inlet	X	Engine flameout	1
+other_engine	J	Warning indication	4049
+other_engine	R	Partial RPM or power loss	1661
+other_engine	K	Fluid loss	1044
+other_engine	N	False warning	929
+other_engine	O	Other	784
+other_engine	E	Vibration or buffet	736
+other_engine	Y	Engine stoppage	639
+other_engine	B	Smoke, fumes, odors, or sparks	580
+other_engine	X	Engine flameout	579
+other_engine	M	Over temperature	504
+other_engine	C	Foreign object damage	194
+other_engine	F	Flight controls affected	127
+other_engine	W	Inadequate quality control	97
+other_engine	G	Multiple failure	46
+other_engine	A	Flame or fire	44
+other_engine	P	No warning indication	44
+other_engine	S	Systems affected	43
+other_engine	D	In-flight separation	40
+other_engine	H	Electrical power loss, 50 percent	18
+other_engine	Z	Significant failure report	14
+other_engine	T	Engine case penetration	5
+other_engine	L	No test	2
+other_engine	I	Flight attitude instruments	1
+turbine	Y	Engine stoppage	52
+turbine	E	Vibration or buffet	49
+turbine	J	Warning indication	45
+turbine	R	Partial RPM or power loss	38
+turbine	X	Engine flameout	15
+turbine	B	Smoke, fumes, odors, or sparks	14
+turbine	K	Fluid loss	14
+turbine	M	Over temperature	13
+turbine	O	Other	5
+turbine	D	In-flight separation	4
+turbine	A	Flame or fire	2
+turbine	C	Foreign object damage	1
+turbine	F	Flight controls affected	1
+turbine	T	Engine case penetration	1
+turbine	Z	Significant failure report	1

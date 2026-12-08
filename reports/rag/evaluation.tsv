@@ -1,0 +1,6 @@
+q	question	sections	answered	cited_reports	invented_ids	facts_covered	facts_expected
+1	What usually goes wrong with the compressor in real fleets, and what do crews do about it?	compressor	True	6	0	2	2
+2	How early do sensors warn before a compressor failure, and which sensor is most reliable?	compressor	True	0	0	2	2
+3	Which turbine parts fail most often and how are turbine problems usually found?	turbine	True	0	0	2	2
+4	What happens when a fan blade is damaged?	fan	True	2	0	2	2
+5	The simulation shows compressor wear building up before failure. Which real compressor failures could condition monitoring catch earlier?	compressor	True	1	0	1	2

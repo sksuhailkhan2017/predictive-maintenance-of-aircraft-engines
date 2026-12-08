@@ -90,7 +90,24 @@ services:
     volumes:
       - neo4j-data:/data
 
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    container_name: pm-elasticsearch
+    hostname: elasticsearch
+    profiles: ["search"]
+    restart: unless-stopped
+    ports: ["127.0.0.1:9200:9200"]
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+    mem_limit: 2g
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
+
 volumes:
   namenode-data:
   datanode-data:
   neo4j-data:
+  es-data:

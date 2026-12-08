@@ -106,6 +106,20 @@ services:
     volumes:
       - es-data:/usr/share/elasticsearch/data
 
+  demo:
+    build: ./demo
+    image: pm-demo:latest
+    container_name: pm-demo
+    profiles: ["demo"]
+    restart: unless-stopped
+    ports: ["127.0.0.1:8501:8501"]
+    environment:
+      - NEO4J_PASSWORD=${NEO4J_PASSWORD}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    mem_limit: 1g
+    volumes:
+      - ..:/opt/project:ro
+
 volumes:
   namenode-data:
   datanode-data:

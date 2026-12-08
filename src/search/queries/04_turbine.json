@@ -1,0 +1,22 @@
+{
+  "size": 0,
+  "query": {
+    "term": {
+      "engine_section": "turbine"
+    }
+  },
+  "aggs": {
+    "conditions": {
+      "terms": {
+        "field": "part_condition"
+      }
+    },
+    "years": {
+      "date_histogram": {
+        "field": "difficulty_date",
+        "calendar_interval": "year",
+        "format": "yyyy"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "took": 57,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1525,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "phases": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "in_flight",
+          "doc_count": 1369
+        },
+        {
+          "key": "unknown",
+          "doc_count": 103
+        },
+        {
+          "key": "inspection",
+          "doc_count": 28
+        },
+        {
+          "key": "ground",
+          "doc_count": 25
+        }
+      ]
+    }
+  }
+}

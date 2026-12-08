@@ -1,0 +1,15 @@
+{
+  "size": 0,
+  "query": {
+    "match_phrase": {
+      "narrative": "compressor stall"
+    }
+  },
+  "aggs": {
+    "phases": {
+      "terms": {
+        "field": "found_phase"
+      }
+    }
+  }
+}

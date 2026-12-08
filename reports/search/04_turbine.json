@@ -1,11 +1,24 @@
 {
-  "question": "Turbine reports: most common part conditions, and reports per year.",
-  "total_hits": 2072,
-  "top_hits": [],
+  "took": 30,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 2072,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
   "aggregations": {
     "conditions": {
       "doc_count_error_upper_bound": 0,
-      "sum_other_doc_count": 504,
+      "sum_other_doc_count": 418,
       "buckets": [
         {
           "key": "DAMAGED",
@@ -38,10 +51,18 @@
         {
           "key": "WORN",
           "doc_count": 50
+        },
+        {
+          "key": "MISSING",
+          "doc_count": 43
+        },
+        {
+          "key": "SEPARATED",
+          "doc_count": 43
         }
       ]
     },
-    "per_year": {
+    "years": {
       "buckets": [
         {
           "key_as_string": "2000",

@@ -1,0 +1,76 @@
+{
+  "hpt, high pressure turbine": {
+    "hpt": 477,
+    "high pressure turbine": 128
+  },
+  "lpt, low pressure turbine": {
+    "lpt": 405,
+    "low pressure turbine": 77
+  },
+  "hpc, high pressure compressor": {
+    "hpc": 683,
+    "high pressure compressor": 104
+  },
+  "lpc, low pressure compressor": {
+    "lpc": 137,
+    "low pressure compressor": 50
+  },
+  "brg, bearing": {
+    "brg": 98,
+    "bearing": 2245
+  },
+  "assy, assembly": {
+    "assy": 1928,
+    "assembly": 1915
+  },
+  "egt, exhaust gas temperature": {
+    "egt": 3146,
+    "exhaust gas temperature": 70
+  },
+  "fod, foreign object damage": {
+    "fod": 558,
+    "foreign object damage": 50
+  },
+  "exact_phrase_baseline": 128,
+  "document_count": 70522,
+  "analyze": {
+    "tokens": [
+      {
+        "token": "high",
+        "start_offset": 0,
+        "end_offset": 3,
+        "type": "SYNONYM",
+        "position": 0
+      },
+      {
+        "token": "hpt",
+        "start_offset": 0,
+        "end_offset": 3,
+        "type": "<ALPHANUM>",
+        "position": 0,
+        "positionLength": 3
+      },
+      {
+        "token": "pressur",
+        "start_offset": 0,
+        "end_offset": 3,
+        "type": "SYNONYM",
+        "position": 1
+      },
+      {
+        "token": "turbin",
+        "start_offset": 0,
+        "end_offset": 3,
+        "type": "SYNONYM",
+        "position": 2
+      },
+      {
+        "token": "blade",
+        "start_offset": 4,
+        "end_offset": 9,
+        "type": "<ALPHANUM>",
+        "position": 3
+      }
+    ]
+  }
+}

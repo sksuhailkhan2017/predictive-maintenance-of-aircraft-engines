@@ -1,0 +1,246 @@
+{
+  "took": 47,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 58,
+      "relation": "eq"
+    },
+    "max_score": 9.5481415,
+    "hits": [
+      {
+        "_index": "sdr_narratives",
+        "_id": "CA010301036",
+        "_score": 9.5481415,
+        "_source": {
+          "report_id": "CA010301036",
+          "difficulty_date": "2001-02-12",
+          "report_year": 2001,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "engine_make": "PWA",
+          "engine_model": "PT6T3",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "WRONG PART",
+          "part_location": "ENGINE",
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "W",
+          "narrative": "(CAN) POWER TURBINE SECTION  DISASSEMBLED FOR EVALUATION. POWER TURBINE BLADES SHOWED A DIFFERENT CONFIG THAN P/N 3027102 POWER TURBINE BLA DES NORMALLY FOUND ON THIS MODEL ENGINE. ALSO PART NO (P/N 3013102) STAMPED ON BLADES WAS CROSSED OUT & P/N 3027102 WAS ENGRAVED. P&W WAS NOTIFIED & RESPONDED THAT SUBJECT BLADES WERE APPLICABLE TO A PT6A ENGINE & NOT PT6T. THEY ALSO STATED THAT THERE IS NO APPRD MODS THAT WOULD ALLOW 3013102 BLADES TO BE REIDENTIFIED. P&WSTATES BLADES MUST BE REMVD FROM SERVICE. 2001-03-05 TC: FORWAEDED TO MAINT & MFG S.U.P."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "DALA2018072704716",
+        "_score": 8.88479,
+        "_source": {
+          "report_id": "DALA2018072704716",
+          "difficulty_date": "2018-07-26",
+          "report_year": 2018,
+          "jasc_code": "7230",
+          "engine_section": "compressor",
+          "aircraft_make": "DOUG",
+          "aircraft_model": "MD88",
+          "engine_make": "PWA",
+          "engine_model": "JT8D219",
+          "part_name": "COMPRESSOR",
+          "part_condition": "STALLED",
+          "part_location": "RIGHT",
+          "found_phase": "in_flight",
+          "stage_code": "CL",
+          "nature_of_condition": "R",
+          "narrative": "FLT 2599 RETURNED TO BNA DUE TO RIGHT ENGINE FAILURE. COMPRESSOR STALL ON TAKEOFF. CREW SHUT DOWN ENGINE PER QRH. MAINTENANCE FOUND OIL IN TAIL PIPE AND TURBINE DAMAGE. THE ENGINE WAS REPLACED."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "YENA2025101601041",
+        "_score": 8.72522,
+        "_source": {
+          "report_id": "YENA2025101601041",
+          "difficulty_date": "2025-10-16",
+          "report_year": 2025,
+          "jasc_code": "7520",
+          "engine_section": "other_engine",
+          "aircraft_make": "AIRBUS",
+          "aircraft_model": "A321271NX",
+          "engine_make": "IAE",
+          "engine_model": "PW1133GAJM",
+          "part_name": "VALVE",
+          "part_condition": "FAULTED",
+          "part_location": "NR 2  ENGINE",
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "J",
+          "narrative": "FLT#1178, LAS-BOS. (ETOPS)  CR 2 ALERT (APPROVAL REQUIRED FOR RESOLUTION) ENG 2 TURB COOL FAULT AFTER LANDING ( TCC/TACC VALVE ); REMOVED AND REPLACED ENG 2 TURBINE CASE COOLING AIR VALVE IAW AMM 75-24-01. OPS CK GOOD. PLACARD REMOVED, MX-4 UPDATED, MCC NOTIFIED."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "NACA2021120800001",
+        "_score": 8.150494,
+        "_source": {
+          "report_id": "NACA2021120800001",
+          "difficulty_date": "2021-12-08",
+          "report_year": 2021,
+          "jasc_code": "7330",
+          "engine_section": "other_engine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "767323",
+          "engine_make": "GE",
+          "engine_model": "CF680C2B6",
+          "part_name": "NONE",
+          "part_condition": "NONE",
+          "found_phase": "in_flight",
+          "stage_code": "CR",
+          "nature_of_condition": "O",
+          "narrative": "L ENG EEC EICAS MESSAGE CAME ON WHILE IN CRUISE. RAN THE QRH AND TURNED BOTH OF THE EEC'S OFF. ACCOMPLISHED BITE TEST FOR EEC MONITOR UNIT TEST PER AMM 77-35-00. FOUND L EEC ELA/EEC A-D/TRIG FAULT CODE. OPEN #1 & #2 ENG COWLS. INSPECT ALL WIRING AND CONNECTORS, FOUND #1 ENGINE PLA TRANSDUCER WIRE CONNECTOR LOOSE. RESECURED PLA WIRE CONNECTOR AND CLEANED CONNECTOR PINS. PERFORMED PREVIOUS EEC MONITOR BITE TEST NO FAULTS FOUND. PERFORMD EICAS MSG FAULT RETRIEVAL PER NAC TASK FORM B767-60 NO FAULT MSG FOUND. PERFORMED GROUND TEST FOR EEC NO FAULTS FOUND PER AMM 73-21-07, AC REMAINS ETOPS 180 GROUND VERIFICATION COMPLETE."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "FJT99059401",
+        "_score": 8.121752,
+        "_source": {
+          "report_id": "FJT99059401",
+          "difficulty_date": "2000-05-19",
+          "report_year": 2000,
+          "jasc_code": "7261",
+          "engine_section": "other_engine",
+          "aircraft_make": "BAG",
+          "aircraft_model": "JETSTM3201",
+          "engine_make": "GARRTT",
+          "engine_model": "TPE33112UA",
+          "part_name": "PUMP",
+          "part_condition": "FAILED",
+          "part_location": "RT ENGINE",
+          "part_total_time": 11666.0,
+          "found_phase": "in_flight",
+          "stage_code": "CR",
+          "nature_of_condition": "K",
+          "narrative": "BNA - FLT 406 - DURING FLT, THE RT ENG OIL LIGHT CAME ON, ENG OIL PRESS FELL TO ZERO.  THE RT ENG WAS SHUT DOWN. THE AC RETURNED TO BNA AND LANDED WITHOUT INCIDENT. INSP REVEALED  ENG OIL TANK WAS EMPTY.  NO EVIDENCE OF  LEAKAGE NOTED.  THE REAR TURBINE BEARING HOUSING AND RT FLAP EXH TRAIL SHOWED EVIDENCE OF BURNED OIL. THE ENG WAS REMOVED AND SHIPPED TO ALLIED SIGNAL FOR  INVEST.  THE RT ENG WAS R/R.   THE TEARDOWN REPORT  STATES, RT ENG FAILED AS A RESULT OF FOD DAMAGE TO THE TURBINE OIL SCAVENGE PUMP.    DEFECTIVE PARTS WERE REPLACED AND THE ENGINE WAS RETURNED TO SERVICE."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "00FDEA00043",
+        "_score": 8.022122,
+        "_source": {
+          "report_id": "00FDEA00043",
+          "difficulty_date": "2000-01-28",
+          "report_year": 2000,
+          "jasc_code": "7532",
+          "engine_section": "other_engine",
+          "aircraft_make": "DOUG",
+          "aircraft_model": "MD11F",
+          "engine_make": "GE",
+          "engine_model": "CF680C2D1F",
+          "part_name": "BLEED VALVE",
+          "part_condition": "MALFUNCTIONED",
+          "part_location": "APU",
+          "found_phase": "in_flight",
+          "stage_code": "CR",
+          "nature_of_condition": "J",
+          "narrative": "00-24 - AC AIR TURN BACK DUE TO NR 1 BLD LOW ALERT.  NR 2 BLD WAS ALREADY DEFERRED.  NO LEAKS NOTED, FOR T/S MANUALLY CLOSED AND LOCKED APU LOAD BLD VALVE.  REMOVED AND INSTALLED APU LOAD BLEED VALVE REF WRI 49-50/5443.   PRESSURE DECAY TEST ALL PASSED.  A/C OK FOR SERVICE."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "AALA20070464",
+        "_score": 7.9976773,
+        "_source": {
+          "report_id": "AALA20070464",
+          "difficulty_date": "2007-03-10",
+          "report_year": 2007,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "7572Q8",
+          "engine_make": "PWA",
+          "engine_model": "PW2037",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "FAILED",
+          "part_location": "RT ENGINE",
+          "found_phase": "in_flight",
+          "stage_code": "CL",
+          "nature_of_condition": "R",
+          "narrative": "LAS INFLIGHT - DURING CLIMB CREW EXPERIENCED SEVERAL RIGHT ENGINE COMPRESSOR STALLS AT ROTATION AND LOUD BANGS.  ENGINE GAS TEMPERATURE TO 664.  SHUTDOWN ENGINE AND LANDED LAS WITHOUT INCIDENT.  REPLACED NUMBER TWO ENGINE ON 12 MARCH 2007 DUE TO TURBINE BLADE FAILURE.  SYSTEM GROUND CHECKED NORMAL OPERATION."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "IPXA2014081183842",
+        "_score": 7.565473,
+        "_source": {
+          "report_id": "IPXA2014081183842",
+          "difficulty_date": "2014-07-31",
+          "report_year": 2014,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "AIRBUS",
+          "aircraft_model": "A300F4622R",
+          "engine_make": "PWA",
+          "engine_model": "PW4158",
+          "part_name": "TURBINE",
+          "part_condition": "FOD",
+          "part_location": "NR 2 ENGINE",
+          "found_phase": "in_flight",
+          "stage_code": "CL",
+          "nature_of_condition": "R",
+          "narrative": "SHORTLY AFTER TAKEOFF CREW SHUTDOWN NR 2 ENGINE DUE TO COMPRESSOR STALL.  EMERGENCY DECLARED.  PERFORMED BOROSCOPE IAW FIM 72-00-40 FIG 122, SHEET 4 BLK 7. FOUND 5TH STAGE BURNER CAN DETERIORATION. SECOND STAGE TURBINE DAMAGE. REPLACED NR 2 ENGINE. LEAK AND OPS CHECKED GOOD PER TC 710001-P1-1-400."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "MALA000656",
+        "_score": 7.5159283,
+        "_source": {
+          "report_id": "MALA000656",
+          "difficulty_date": "2000-11-03",
+          "report_year": 2000,
+          "jasc_code": "7720",
+          "engine_section": "other_engine",
+          "aircraft_make": "SAAB",
+          "aircraft_model": "340B",
+          "part_name": "CONTROLLER",
+          "part_condition": "FAILED",
+          "part_location": "LT ENG HEAT",
+          "found_phase": "in_flight",
+          "stage_code": "CL",
+          "nature_of_condition": "J",
+          "narrative": "LT DUCT OVERTEMP AFTER T/O.  RETURNED TO MSP DUE TO ICING CONDITIONS.  ON T/O TURNED LEFT AND BLD TO AUTO GOV OVERTEMP.  DUCT IN MANUAL AND AUTO MODE PER ORH RESET LT BLD.  TWICE COULD NOT CONTROL TEMP, LT BLD TO CLOSED POSITION.  MAINTENANCE REPLACED LT DUAL TEMP CONTROLLER P/N 776902-2, SN/OFF 98022259, SN/ON 960512, PER SAAB AMM 21-61-05.  OPS CHECK GOOD."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "2008032701",
+        "_score": 7.481856,
+        "_source": {
+          "report_id": "2008032701",
+          "difficulty_date": "2008-03-27",
+          "report_year": 2008,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "727233",
+          "engine_make": "PWA",
+          "engine_model": "JT8D17A",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "FAILED",
+          "part_location": "NR 3 ENGINE",
+          "part_total_time": 2929.0,
+          "found_phase": "in_flight",
+          "stage_code": "TO",
+          "nature_of_condition": "R",
+          "narrative": "FLT 433 MIA-BLA - CREW REPORTED, LOSS POWER ON NUMBER NR 3 ENGINE ON TAKEOFF.  THE CAPTAIN REJECTED TAKEOFF ROLL AT APPROXIMATELY 10 KNOTS.  AIRCRAFT RETURNED BACK TO AMERIJET LINE MAINTENANCE FACILITY WITHOUT FURTHER INCIDENT.  MAINTENANCE FOUND MULTIPLE TURBINE BLADES FAILED AND ENGINE WAS BEYOND LINE MAINTENANCE REPAIR.  ENGINE IS SCHEDULED FOR REPLACEMENT AND DAMAGED ENGINE IS BEING SENT TO REPAIR FACILITY.  SHOP BORESCOPE INSPECTION REVEALED T-1 VISIBLE BLADES ACCEPTABLE, T-2 BLADES DAMAGED, T-3 AND T-4 BLADES TOTALLY DESTROYED. CONCLUSION - BLADE FAILURES COMMENCED WITH T-3."
+        }
+      }
+    ]
+  }
+}

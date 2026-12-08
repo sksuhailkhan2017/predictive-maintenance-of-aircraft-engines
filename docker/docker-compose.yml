@@ -90,13 +90,14 @@ services:
     volumes:
       - neo4j-data:/data
 
+
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
     container_name: pm-elasticsearch
     hostname: elasticsearch
     profiles: ["search"]
     restart: unless-stopped
-    ports: ["9200:9200"]
+    ports: ["127.0.0.1:9200:9200"]
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false

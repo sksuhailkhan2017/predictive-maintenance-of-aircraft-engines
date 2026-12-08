@@ -1,0 +1,32 @@
+{
+  "size": 0,
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "term": {
+            "engine_section": "compressor"
+          }
+        },
+        {
+          "term": {
+            "found_phase": "in_flight"
+          }
+        }
+      ]
+    }
+  },
+  "aggs": {
+    "unusual": {
+      "significant_text": {
+        "field": "narrative",
+        "filter_duplicate_text": true,
+        "background_filter": {
+          "term": {
+            "engine_section": "compressor"
+          }
+        }
+      }
+    }
+  }
+}

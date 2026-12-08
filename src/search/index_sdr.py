@@ -1,77 +1,72 @@
-"""Index lakehouse.pm.sdr_reports into Elasticsearch (index sdr_narratives).
-
-Run inside pm-spark-master:
-  spark-submit /opt/project/src/search/index_sdr.py
-"""
+"""Index FAA reports from Iceberg."""
 import json
-from datetime import date
-from itertools import islice
+import os
+from datetime import date, datetime
 from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
-from src.search.es import INDEX, request
-
+INDEX = "sdr_narratives"
+ES_URL = os.getenv("ES_URL", "http://elasticsearch:9200")
 MAPPING = Path(__file__).with_name("sdr_narratives_mapping.json")
-BATCH = 2000
-FIELDS = ["report_id", "difficulty_date", "report_year", "jasc_code", "engine_section",
-          "aircraft_make", "aircraft_model", "engine_make", "engine_model",
-          "part_name", "part_condition", "part_location", "part_total_time",
-          "found_phase", "stage_code", "nature_of_condition", "precaution_code", "narrative"]
 
 
 def row_to_doc(row):
-    """One table row (dict) to one Elasticsearch document: ISO dates, no empty fields."""
-    doc = {}
-    for field in FIELDS:
-        value = row.get(field)
-        if isinstance(value, str):
-            value = value.strip()
-        if value is None or value == "":
-            continue
-        if isinstance(value, date):
-            value = value.isoformat()
-        doc[field] = value
-    return doc
+    values = row.asDict() if hasattr(row, "asDict") else dict(row)
+    return {k: v.isoformat() if isinstance(v, (date, datetime)) else v
+            for k, v in values.items() if v is not None}
 
 
-def bulk_body(docs):
-    """Turn documents into the newline-delimited body that _bulk expects."""
-    lines = []
-    for doc in docs:
-        lines.append(json.dumps({"index": {"_index": INDEX, "_id": doc["report_id"]}}))
-        lines.append(json.dumps(doc))
-    return "\n".join(lines) + "\n"
-
-
-def recreate_index():
-    exists = True
+def request(method, path, body=None, content_type="application/json"):
+    if isinstance(body, dict):
+        body = json.dumps(body).encode()
+    elif isinstance(body, str):
+        body = body.encode()
+    req = Request(ES_URL + path, data=body, method=method,
+                  headers={"Content-Type": content_type})
     try:
-        request("HEAD", f"/{INDEX}")
-    except RuntimeError:
-        exists = False
-    if exists:
-        request("DELETE", f"/{INDEX}")
-    request("PUT", f"/{INDEX}", json.loads(MAPPING.read_text(encoding="utf-8")))
+        with urlopen(req, timeout=120) as response:
+            return json.load(response)
+    except HTTPError as exc:
+        print(exc.read().decode())
+        raise
+
+
+def send_batch(batch):
+    result = request("POST", "/_bulk", "\n".join(batch) + "\n", "application/x-ndjson")
+    if result.get("errors"):
+        raise RuntimeError(next(x for x in result["items"] if x["index"].get("error")))
 
 
 def main():
     from src.common.spark import get_spark
-
-    spark = get_spark("index_sdr")
-    spark.sparkContext.setLogLevel("WARN")
+    spark = get_spark("index_sdr_reports")
     try:
-        recreate_index()
-        rows = spark.table("lakehouse.pm.sdr_reports").select(*FIELDS).toLocalIterator()
-        docs = (row_to_doc(r.asDict()) for r in rows)
-        sent = 0
-        while batch := list(islice(docs, BATCH)):
-            result = request("POST", "/_bulk", bulk_body(batch), ndjson=True)
-            if result.get("errors"):
-                failed = next(i for i in result["items"] if i["index"].get("error"))
-                raise RuntimeError(f"bulk error: {failed}")
-            sent += len(batch)
+        mapping = json.loads(MAPPING.read_text())
+        df = spark.table("lakehouse.pm.sdr_reports").select(*mapping["mappings"]["properties"])
+        try:
+            request("DELETE", f"/{INDEX}")
+        except HTTPError as exc:
+            if exc.code != 404:
+                raise
+        request("PUT", f"/{INDEX}", mapping)
+        batch, total = [], 0
+        for row in df.toLocalIterator():
+            doc = row_to_doc(row)
+            batch.extend([json.dumps({"index": {"_index": INDEX, "_id": str(doc["report_id"])}}),
+                          json.dumps(doc, allow_nan=False)])
+            total += 1
+            if len(batch) >= 4000:
+                send_batch(batch)
+                batch = []
+                print(f"Processed {total}")
+        if batch:
+            send_batch(batch)
         request("POST", f"/{INDEX}/_refresh")
         count = request("GET", f"/{INDEX}/_count")["count"]
-        print(f"sent {sent:,} documents, {INDEX} now holds {count:,}", flush=True)
+        print(f"Indexed documents: {count}")
+        if count != total:
+            raise RuntimeError(f"Expected {total}, got {count}")
     finally:
         spark.stop()
 

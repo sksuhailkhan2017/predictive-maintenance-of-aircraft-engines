@@ -1,0 +1,13 @@
+{
+  "query": {
+    "multi_match": {
+      "query": "high pressure turbine blade",
+      "fields": [
+        "part_name^2",
+        "narrative"
+      ],
+      "operator": "and"
+    }
+  },
+  "size": 10
+}

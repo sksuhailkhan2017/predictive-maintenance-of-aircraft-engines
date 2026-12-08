@@ -1,0 +1,86 @@
+{
+  "took": 25,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1560,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "unusual": {
+      "doc_count": 1560,
+      "bg_count": 3192,
+      "buckets": [
+        {
+          "key": "takeoff",
+          "doc_count": 365,
+          "score": 0.1850732431806034,
+          "bg_count": 417
+        },
+        {
+          "key": "stall",
+          "doc_count": 591,
+          "score": 0.18465927203650728,
+          "bg_count": 813
+        },
+        {
+          "key": "climb",
+          "doc_count": 266,
+          "score": 0.13781340305490575,
+          "bg_count": 301
+        },
+        {
+          "key": "crew",
+          "doc_count": 314,
+          "score": 0.12778199356590433,
+          "bg_count": 393
+        },
+        {
+          "key": "power",
+          "doc_count": 320,
+          "score": 0.11929603902848047,
+          "bg_count": 414
+        },
+        {
+          "key": "land",
+          "doc_count": 350,
+          "score": 0.11178232774628011,
+          "bg_count": 478
+        },
+        {
+          "key": "vibrat",
+          "doc_count": 254,
+          "score": 0.08606648103028196,
+          "bg_count": 340
+        },
+        {
+          "key": "cruis",
+          "doc_count": 127,
+          "score": 0.07765285996055228,
+          "bg_count": 133
+        },
+        {
+          "key": "flight",
+          "doc_count": 336,
+          "score": 0.0738313609467456,
+          "bg_count": 512
+        },
+        {
+          "key": "at",
+          "doc_count": 643,
+          "score": 0.07028940912632396,
+          "bg_count": 1124
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "took": 76,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 273,
+      "relation": "eq"
+    },
+    "max_score": 18.15367,
+    "hits": [
+      {
+        "_index": "sdr_narratives",
+        "_id": "AU510002060",
+        "_score": 18.15367,
+        "_source": {
+          "report_id": "AU510002060",
+          "difficulty_date": "2005-12-12",
+          "report_year": 2005,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "737476",
+          "engine_make": "CFMINT",
+          "engine_model": "CFM563C",
+          "part_name": "SHROUD",
+          "part_condition": "FAILED",
+          "part_location": "TURBINE",
+          "part_total_time": 42120.0,
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "O",
+          "narrative": "(AUS) LT ENGINE FAILED TO START.  INVESTIGATION FOUND ENGINE SEIZED AND A SMALL AMOUNT OF DEBRIS IN THE TAILPIPE.  BOROSCOPE INSPECTION FOUND DAMAGE TO HIGH PRESSURE TURBINE (HPT).  INVESTIGATION FOUND THE HPT SHOUD HAD FAILED AND LODGED BETWEEN THE HPT BLADES AND THE FIRST STAGE LPT NOZZLE GUIDE VANE CAUSING THE N2 TO SEIZE.  FURTHER INVESTIGATION CONTINUING. (CASA NR 510002060)"
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300002",
+        "_score": 16.662485,
+        "_source": {
+          "report_id": "SW07200300002",
+          "difficulty_date": "2003-04-16",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "MISSING",
+          "part_location": "ENGINE",
+          "part_total_time": 1136.0,
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "O",
+          "narrative": "BOROSCOPE INSPECTION REVEALED THE LOSS OF HIGH PRESSURE TURBINE BLADES."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300008",
+        "_score": 15.921547,
+        "_source": {
+          "report_id": "SW07200300008",
+          "difficulty_date": "2003-08-01",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "DAMAGED",
+          "part_location": "ENGINE",
+          "part_total_time": 671.0,
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "E",
+          "narrative": "ENGINE WAS REMOVED FOR HIGH VIBRATION AND DAMAGED 2ND STAGE HIGH PRESSURE TURBINE BLADES."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300005",
+        "_score": 15.746495,
+        "_source": {
+          "report_id": "SW07200300005",
+          "difficulty_date": "2003-06-06",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "MISSING",
+          "part_location": "ENGINE",
+          "part_total_time": 285.0,
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "E",
+          "narrative": "THE MAINTENANCE PERSONNEL DISCOVERED 2ND STAGE HIGH PRESSURE TURBINE BLADES MISSING FROM THE TURBINE WHEEL."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300009",
+        "_score": 15.746495,
+        "_source": {
+          "report_id": "SW07200300009",
+          "difficulty_date": "2003-08-22",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "DAMAGED",
+          "part_location": "ENGINE",
+          "part_total_time": 1206.0,
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "E",
+          "narrative": "MAINTENANCE PERSONNEL PERFORMED A BOROSCOPE AND FOUND THE 2ND STAGE HIGH PRESSURE TURBINE BLADES DAMAGED."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "AUS20030421",
+        "_score": 15.685694,
+        "_source": {
+          "report_id": "AUS20030421",
+          "difficulty_date": "2003-04-13",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "737400",
+          "engine_make": "CFMINT",
+          "engine_model": "CFM563C",
+          "part_name": "BLADE",
+          "part_condition": "DAMAGED",
+          "part_location": "TURBINE SECTION",
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "O",
+          "narrative": "(AUS) NR 2 ENGINE HIGH PRESSURE TURBINE BLADES DAMAGED. ONE BLADE HAD MATERIAL MISSING AND TWO BLADES HAD IMPACT CRACKING. FOUND DURING BOROSCOPE INSPECTION."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300004",
+        "_score": 14.925967,
+        "_source": {
+          "report_id": "SW07200300004",
+          "difficulty_date": "2003-05-16",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "DAMAGED",
+          "part_location": "2ND STAGE",
+          "part_total_time": 324.0,
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "E",
+          "narrative": "WHILE PERFORMING A BOROSCOPE INSPECTION AFTER A PEAK VIBRATION, THE MAINTENANCE PERSONNEL DISCOVERED 2ND STAGE HIGH PRESSURE TURBINE BLADES DAMAGE."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "AUS20010902",
+        "_score": 14.925967,
+        "_source": {
+          "report_id": "AUS20010902",
+          "difficulty_date": "2001-06-27",
+          "report_year": 2001,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "737400",
+          "engine_make": "CFMINT",
+          "engine_model": "CFM563C",
+          "part_name": "BLADE",
+          "part_condition": "CRACKED",
+          "part_location": "TURBINE SECTION",
+          "found_phase": "inspection",
+          "stage_code": "IN",
+          "nature_of_condition": "O",
+          "narrative": "(AUS) NR 1 ENGINE HIGH PRESSURE TURBINE BLADE CRACKED FROM HOLE. FOUND DURING BOROSCOPE INSPECTION IAW EI 737-72-525."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "SW07200300001",
+        "_score": 14.473452,
+        "_source": {
+          "report_id": "SW07200300001",
+          "difficulty_date": "2003-04-16",
+          "report_year": 2003,
+          "jasc_code": "7250",
+          "engine_section": "turbine",
+          "aircraft_make": "CNDAIR",
+          "aircraft_model": "CL6002C10",
+          "engine_make": "GE",
+          "engine_model": "CF348C1",
+          "part_name": "TURBINE BLADES",
+          "part_condition": "DAMAGED",
+          "part_location": "ENGINE",
+          "part_total_time": 962.0,
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "E",
+          "narrative": "THE CREW REPORTED N2 VIBRATION AFTER WHICH THE MAINTENANCE PERSONNEL PERFORMED A BOROSCOPE INSPECTION WHERE THEY DISCOVERED THE HIGH PRESSURE TURBINE BLADE DAMAGE."
+        }
+      },
+      {
+        "_index": "sdr_narratives",
+        "_id": "AWXA200300868",
+        "_score": 14.333332,
+        "_source": {
+          "report_id": "AWXA200300868",
+          "difficulty_date": "2003-07-30",
+          "report_year": 2003,
+          "jasc_code": "7230",
+          "engine_section": "compressor",
+          "aircraft_make": "BOEING",
+          "aircraft_model": "73733A",
+          "engine_make": "CFMINT",
+          "engine_model": "CFM563B1US",
+          "part_name": "BLADE",
+          "part_condition": "DAMAGED",
+          "part_location": "NR 2 COMPRESSOR",
+          "found_phase": "unknown",
+          "stage_code": "NR",
+          "nature_of_condition": "C",
+          "narrative": "FORIEGN OBJECT DAMAGE WAS FOUND ON THE NR  2 ENGINE FAN BLADES. MAINTENANCE PERFORMED A FOD INSPECTION OF THE NO. 2 ENGINE IAW T/C I8M05030, AND BORESCOPED THE HIGH PRESSURE TURBINE (HTP) IAW T/C I5M72017, NO DAMAGE WAS NOTED TO HPT. REMOVED AND REPLACED ALL FAN BLADES ON THE NO. 2 ENGINE IAW AMM 72-31-02.  NR 2 ENGINE VIBRATION BEYOND LIMITS, REMOVED AND REPLACED ENGINE IAW T/C R5M71001, F8M71001, AND F8M75001, OPERATIONAL CHECK WAS GOOD."
+        }
+      }
+    ]
+  }
+}

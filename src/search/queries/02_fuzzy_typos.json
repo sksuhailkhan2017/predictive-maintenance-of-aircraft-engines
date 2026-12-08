@@ -1,9 +1,0 @@
-{
-  "question": "Typos: 'turbin blaed' still finds turbine blade reports (fuzzy matching).",
-  "body": {
-    "track_total_hits": true,
-    "size": 5,
-    "query": {"multi_match": {"query": "turbin blaed", "fields": ["part_name^2", "narrative"], "fuzziness": "AUTO"}},
-    "aggs": {"by_section": {"terms": {"field": "engine_section", "size": 6}}}
-  }
-}

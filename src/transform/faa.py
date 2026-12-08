@@ -14,7 +14,7 @@ OUTPUT_COLS = ["report_id", "difficulty_date", "report_year", "jasc_code", "jasc
                "engine_section", "aircraft_make", "aircraft_model", "engine_make", "engine_model",
                "part_name", "part_condition", "part_location", "part_total_time",
                "aircraft_total_time", "stage_code", "found_phase", "how_discovered_code",
-               "nature_of_condition", "narrative"]
+               "nature_of_condition", "narrative", "precaution_code"]
 
 
 def read_sdr(spark, raw_dir=RAW_DIR):
@@ -58,6 +58,7 @@ def select_columns(df):
         _upper("HowDiscoveredCode").alias("how_discovered_code"),
         F.trim("NatureOfConditionA").alias("nature_of_condition"),
         F.col("Discrepancy").alias("narrative"),
+        F.trim("PrecautionaryProcedureA").alias("precaution_code"),
     )
 
 

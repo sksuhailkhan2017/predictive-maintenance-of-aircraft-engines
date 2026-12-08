@@ -1,0 +1,31 @@
+section	part	reports
+combustor	COMBUSTION LINER	49
+combustor	COMBUST CHAMBER	40
+combustor	COMBUSTION CASE	26
+combustor	CASE	24
+combustor	LINER	17
+compressor	COMPRESSOR	859
+compressor	BLADE	673
+compressor	BLADES	148
+compressor	ENGINE	135
+compressor	BEARING	85
+fan	BLADE	209
+fan	FAN BLADE	188
+fan	SPACER	74
+fan	SHIM	70
+fan	FAN	61
+inlet	BLADE	164
+inlet	SPINNER	134
+inlet	SHIM	83
+inlet	SPACER	83
+inlet	PANEL	67
+other_engine	ENGINE	10846
+other_engine	PUMP	1285
+other_engine	OIL SYSTEM	1187
+other_engine	BLEED VALVE	1081
+other_engine	FUEL CONTROL	1058
+turbine	TURBINE BLADES	347
+turbine	BEARING	247
+turbine	BLADE	241
+turbine	TURBINE	204
+turbine	TURBINE WHEEL	168

@@ -1,0 +1,421 @@
+section	nasa_subset	sensor	sensor_label	median_lead_cycles	pct_engines_alarmed	faa_part	faa_reports
+compressor	FD001	sensor_9	Nc core speed	65	66.0	COMPRESSOR	859
+compressor	FD001	sensor_9	Nc core speed	65	66.0	BLADE	673
+compressor	FD001	sensor_9	Nc core speed	65	66.0	BLADES	148
+compressor	FD001	sensor_9	Nc core speed	65	66.0	ENGINE	135
+compressor	FD001	sensor_9	Nc core speed	65	66.0	BEARING	85
+compressor	FD001	sensor_14	NRc corrected core speed	57	78.0	COMPRESSOR	859
+compressor	FD001	sensor_14	NRc corrected core speed	57	78.0	BLADE	673
+compressor	FD001	sensor_14	NRc corrected core speed	57	78.0	BLADES	148
+compressor	FD001	sensor_14	NRc corrected core speed	57	78.0	ENGINE	135
+compressor	FD001	sensor_14	NRc corrected core speed	57	78.0	BEARING	85
+compressor	FD001	sensor_11	Ps30 HPC static pressure	40	100.0	COMPRESSOR	859
+compressor	FD001	sensor_11	Ps30 HPC static pressure	40	100.0	BLADE	673
+compressor	FD001	sensor_11	Ps30 HPC static pressure	40	100.0	BLADES	148
+compressor	FD001	sensor_11	Ps30 HPC static pressure	40	100.0	ENGINE	135
+compressor	FD001	sensor_11	Ps30 HPC static pressure	40	100.0	BEARING	85
+compressor	FD001	sensor_12	phi fuel flow / Ps30	40	100.0	COMPRESSOR	859
+compressor	FD001	sensor_12	phi fuel flow / Ps30	40	100.0	BLADE	673
+compressor	FD001	sensor_12	phi fuel flow / Ps30	40	100.0	BLADES	148
+compressor	FD001	sensor_12	phi fuel flow / Ps30	40	100.0	ENGINE	135
+compressor	FD001	sensor_12	phi fuel flow / Ps30	40	100.0	BEARING	85
+compressor	FD001	sensor_7	P30 HPC outlet pressure	36	100.0	COMPRESSOR	859
+compressor	FD001	sensor_7	P30 HPC outlet pressure	36	100.0	BLADE	673
+compressor	FD001	sensor_7	P30 HPC outlet pressure	36	100.0	BLADES	148
+compressor	FD001	sensor_7	P30 HPC outlet pressure	36	100.0	ENGINE	135
+compressor	FD001	sensor_7	P30 HPC outlet pressure	36	100.0	BEARING	85
+compressor	FD001	sensor_13	NRf corrected fan speed	35	83.0	COMPRESSOR	859
+compressor	FD001	sensor_13	NRf corrected fan speed	35	83.0	BLADE	673
+compressor	FD001	sensor_13	NRf corrected fan speed	35	83.0	BLADES	148
+compressor	FD001	sensor_13	NRf corrected fan speed	35	83.0	ENGINE	135
+compressor	FD001	sensor_13	NRf corrected fan speed	35	83.0	BEARING	85
+compressor	FD001	sensor_4	T50 LPT outlet temp	35	100.0	COMPRESSOR	859
+compressor	FD001	sensor_4	T50 LPT outlet temp	35	100.0	BLADE	673
+compressor	FD001	sensor_4	T50 LPT outlet temp	35	100.0	BLADES	148
+compressor	FD001	sensor_4	T50 LPT outlet temp	35	100.0	ENGINE	135
+compressor	FD001	sensor_4	T50 LPT outlet temp	35	100.0	BEARING	85
+compressor	FD001	sensor_8	Nf fan speed	31	83.0	COMPRESSOR	859
+compressor	FD001	sensor_8	Nf fan speed	31	83.0	BLADE	673
+compressor	FD001	sensor_8	Nf fan speed	31	83.0	BLADES	148
+compressor	FD001	sensor_8	Nf fan speed	31	83.0	ENGINE	135
+compressor	FD001	sensor_8	Nf fan speed	31	83.0	BEARING	85
+compressor	FD001	sensor_15	BPR bypass ratio	24	97.0	COMPRESSOR	859
+compressor	FD001	sensor_15	BPR bypass ratio	24	97.0	BLADE	673
+compressor	FD001	sensor_15	BPR bypass ratio	24	97.0	BLADES	148
+compressor	FD001	sensor_15	BPR bypass ratio	24	97.0	ENGINE	135
+compressor	FD001	sensor_15	BPR bypass ratio	24	97.0	BEARING	85
+compressor	FD001	sensor_20	W31 HPT coolant bleed	21	99.0	COMPRESSOR	859
+compressor	FD001	sensor_20	W31 HPT coolant bleed	21	99.0	BLADE	673
+compressor	FD001	sensor_20	W31 HPT coolant bleed	21	99.0	BLADES	148
+compressor	FD001	sensor_20	W31 HPT coolant bleed	21	99.0	ENGINE	135
+compressor	FD001	sensor_20	W31 HPT coolant bleed	21	99.0	BEARING	85
+compressor	FD001	sensor_21	W32 LPT coolant bleed	21	98.0	COMPRESSOR	859
+compressor	FD001	sensor_21	W32 LPT coolant bleed	21	98.0	BLADE	673
+compressor	FD001	sensor_21	W32 LPT coolant bleed	21	98.0	BLADES	148
+compressor	FD001	sensor_21	W32 LPT coolant bleed	21	98.0	ENGINE	135
+compressor	FD001	sensor_21	W32 LPT coolant bleed	21	98.0	BEARING	85
+compressor	FD001	sensor_2	T24 LPC outlet temp	18	86.0	COMPRESSOR	859
+compressor	FD001	sensor_2	T24 LPC outlet temp	18	86.0	BLADE	673
+compressor	FD001	sensor_2	T24 LPC outlet temp	18	86.0	BLADES	148
+compressor	FD001	sensor_2	T24 LPC outlet temp	18	86.0	ENGINE	135
+compressor	FD001	sensor_2	T24 LPC outlet temp	18	86.0	BEARING	85
+compressor	FD001	sensor_17	htBleed bleed enthalpy	16	93.0	COMPRESSOR	859
+compressor	FD001	sensor_17	htBleed bleed enthalpy	16	93.0	BLADE	673
+compressor	FD001	sensor_17	htBleed bleed enthalpy	16	93.0	BLADES	148
+compressor	FD001	sensor_17	htBleed bleed enthalpy	16	93.0	ENGINE	135
+compressor	FD001	sensor_17	htBleed bleed enthalpy	16	93.0	BEARING	85
+compressor	FD001	sensor_3	T30 HPC outlet temp	14	78.0	COMPRESSOR	859
+compressor	FD001	sensor_3	T30 HPC outlet temp	14	78.0	BLADE	673
+compressor	FD001	sensor_3	T30 HPC outlet temp	14	78.0	BLADES	148
+compressor	FD001	sensor_3	T30 HPC outlet temp	14	78.0	ENGINE	135
+compressor	FD001	sensor_3	T30 HPC outlet temp	14	78.0	BEARING	85
+compressor	FD002	sensor_9	Nc core speed	58	63.5	COMPRESSOR	859
+compressor	FD002	sensor_9	Nc core speed	58	63.5	BLADE	673
+compressor	FD002	sensor_9	Nc core speed	58	63.5	BLADES	148
+compressor	FD002	sensor_9	Nc core speed	58	63.5	ENGINE	135
+compressor	FD002	sensor_9	Nc core speed	58	63.5	BEARING	85
+compressor	FD002	sensor_14	NRc corrected core speed	47	73.5	COMPRESSOR	859
+compressor	FD002	sensor_14	NRc corrected core speed	47	73.5	BLADE	673
+compressor	FD002	sensor_14	NRc corrected core speed	47	73.5	BLADES	148
+compressor	FD002	sensor_14	NRc corrected core speed	47	73.5	ENGINE	135
+compressor	FD002	sensor_14	NRc corrected core speed	47	73.5	BEARING	85
+compressor	FD002	sensor_11	Ps30 HPC static pressure	39	100.0	COMPRESSOR	859
+compressor	FD002	sensor_11	Ps30 HPC static pressure	39	100.0	BLADE	673
+compressor	FD002	sensor_11	Ps30 HPC static pressure	39	100.0	BLADES	148
+compressor	FD002	sensor_11	Ps30 HPC static pressure	39	100.0	ENGINE	135
+compressor	FD002	sensor_11	Ps30 HPC static pressure	39	100.0	BEARING	85
+compressor	FD002	sensor_8	Nf fan speed	35	65.8	COMPRESSOR	859
+compressor	FD002	sensor_8	Nf fan speed	35	65.8	BLADE	673
+compressor	FD002	sensor_8	Nf fan speed	35	65.8	BLADES	148
+compressor	FD002	sensor_8	Nf fan speed	35	65.8	ENGINE	135
+compressor	FD002	sensor_8	Nf fan speed	35	65.8	BEARING	85
+compressor	FD002	sensor_13	NRf corrected fan speed	34	66.5	COMPRESSOR	859
+compressor	FD002	sensor_13	NRf corrected fan speed	34	66.5	BLADE	673
+compressor	FD002	sensor_13	NRf corrected fan speed	34	66.5	BLADES	148
+compressor	FD002	sensor_13	NRf corrected fan speed	34	66.5	ENGINE	135
+compressor	FD002	sensor_13	NRf corrected fan speed	34	66.5	BEARING	85
+compressor	FD002	sensor_15	BPR bypass ratio	27	99.6	COMPRESSOR	859
+compressor	FD002	sensor_15	BPR bypass ratio	27	99.6	BLADE	673
+compressor	FD002	sensor_15	BPR bypass ratio	27	99.6	BLADES	148
+compressor	FD002	sensor_15	BPR bypass ratio	27	99.6	ENGINE	135
+compressor	FD002	sensor_15	BPR bypass ratio	27	99.6	BEARING	85
+compressor	FD002	sensor_4	T50 LPT outlet temp	27	99.2	COMPRESSOR	859
+compressor	FD002	sensor_4	T50 LPT outlet temp	27	99.2	BLADE	673
+compressor	FD002	sensor_4	T50 LPT outlet temp	27	99.2	BLADES	148
+compressor	FD002	sensor_4	T50 LPT outlet temp	27	99.2	ENGINE	135
+compressor	FD002	sensor_4	T50 LPT outlet temp	27	99.2	BEARING	85
+compressor	FD002	sensor_2	T24 LPC outlet temp	13	73.1	COMPRESSOR	859
+compressor	FD002	sensor_2	T24 LPC outlet temp	13	73.1	BLADE	673
+compressor	FD002	sensor_2	T24 LPC outlet temp	13	73.1	BLADES	148
+compressor	FD002	sensor_2	T24 LPC outlet temp	13	73.1	ENGINE	135
+compressor	FD002	sensor_2	T24 LPC outlet temp	13	73.1	BEARING	85
+compressor	FD002	sensor_17	htBleed bleed enthalpy	12	80.4	COMPRESSOR	859
+compressor	FD002	sensor_17	htBleed bleed enthalpy	12	80.4	BLADE	673
+compressor	FD002	sensor_17	htBleed bleed enthalpy	12	80.4	BLADES	148
+compressor	FD002	sensor_17	htBleed bleed enthalpy	12	80.4	ENGINE	135
+compressor	FD002	sensor_17	htBleed bleed enthalpy	12	80.4	BEARING	85
+compressor	FD002	sensor_12	phi fuel flow / Ps30	11	57.7	COMPRESSOR	859
+compressor	FD002	sensor_12	phi fuel flow / Ps30	11	57.7	BLADE	673
+compressor	FD002	sensor_12	phi fuel flow / Ps30	11	57.7	BLADES	148
+compressor	FD002	sensor_12	phi fuel flow / Ps30	11	57.7	ENGINE	135
+compressor	FD002	sensor_12	phi fuel flow / Ps30	11	57.7	BEARING	85
+compressor	FD002	sensor_3	T30 HPC outlet temp	10	68.1	COMPRESSOR	859
+compressor	FD002	sensor_3	T30 HPC outlet temp	10	68.1	BLADE	673
+compressor	FD002	sensor_3	T30 HPC outlet temp	10	68.1	BLADES	148
+compressor	FD002	sensor_3	T30 HPC outlet temp	10	68.1	ENGINE	135
+compressor	FD002	sensor_3	T30 HPC outlet temp	10	68.1	BEARING	85
+compressor	FD002	sensor_7	P30 HPC outlet pressure	10	43.5	COMPRESSOR	859
+compressor	FD002	sensor_7	P30 HPC outlet pressure	10	43.5	BLADE	673
+compressor	FD002	sensor_7	P30 HPC outlet pressure	10	43.5	BLADES	148
+compressor	FD002	sensor_7	P30 HPC outlet pressure	10	43.5	ENGINE	135
+compressor	FD002	sensor_7	P30 HPC outlet pressure	10	43.5	BEARING	85
+compressor	FD002	sensor_21	W32 LPT coolant bleed	7	21.5	COMPRESSOR	859
+compressor	FD002	sensor_21	W32 LPT coolant bleed	7	21.5	BLADE	673
+compressor	FD002	sensor_21	W32 LPT coolant bleed	7	21.5	BLADES	148
+compressor	FD002	sensor_21	W32 LPT coolant bleed	7	21.5	ENGINE	135
+compressor	FD002	sensor_21	W32 LPT coolant bleed	7	21.5	BEARING	85
+compressor	FD002	sensor_20	W31 HPT coolant bleed	4	24.6	COMPRESSOR	859
+compressor	FD002	sensor_20	W31 HPT coolant bleed	4	24.6	BLADE	673
+compressor	FD002	sensor_20	W31 HPT coolant bleed	4	24.6	BLADES	148
+compressor	FD002	sensor_20	W31 HPT coolant bleed	4	24.6	ENGINE	135
+compressor	FD002	sensor_20	W31 HPT coolant bleed	4	24.6	BEARING	85
+compressor	FD003	sensor_14	NRc corrected core speed	78	85.0	COMPRESSOR	859
+compressor	FD003	sensor_14	NRc corrected core speed	78	85.0	BLADE	673
+compressor	FD003	sensor_14	NRc corrected core speed	78	85.0	BLADES	148
+compressor	FD003	sensor_14	NRc corrected core speed	78	85.0	ENGINE	135
+compressor	FD003	sensor_14	NRc corrected core speed	78	85.0	BEARING	85
+compressor	FD003	sensor_9	Nc core speed	75	86.0	COMPRESSOR	859
+compressor	FD003	sensor_9	Nc core speed	75	86.0	BLADE	673
+compressor	FD003	sensor_9	Nc core speed	75	86.0	BLADES	148
+compressor	FD003	sensor_9	Nc core speed	75	86.0	ENGINE	135
+compressor	FD003	sensor_9	Nc core speed	75	86.0	BEARING	85
+compressor	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	COMPRESSOR	859
+compressor	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	BLADE	673
+compressor	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	BLADES	148
+compressor	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	ENGINE	135
+compressor	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	BEARING	85
+compressor	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	COMPRESSOR	859
+compressor	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	BLADE	673
+compressor	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	BLADES	148
+compressor	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	ENGINE	135
+compressor	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	BEARING	85
+compressor	FD003	sensor_8	Nf fan speed	52	91.0	COMPRESSOR	859
+compressor	FD003	sensor_8	Nf fan speed	52	91.0	BLADE	673
+compressor	FD003	sensor_8	Nf fan speed	52	91.0	BLADES	148
+compressor	FD003	sensor_8	Nf fan speed	52	91.0	ENGINE	135
+compressor	FD003	sensor_8	Nf fan speed	52	91.0	BEARING	85
+compressor	FD003	sensor_13	NRf corrected fan speed	51	87.0	COMPRESSOR	859
+compressor	FD003	sensor_13	NRf corrected fan speed	51	87.0	BLADE	673
+compressor	FD003	sensor_13	NRf corrected fan speed	51	87.0	BLADES	148
+compressor	FD003	sensor_13	NRf corrected fan speed	51	87.0	ENGINE	135
+compressor	FD003	sensor_13	NRf corrected fan speed	51	87.0	BEARING	85
+compressor	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	COMPRESSOR	859
+compressor	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	BLADE	673
+compressor	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	BLADES	148
+compressor	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	ENGINE	135
+compressor	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	BEARING	85
+compressor	FD003	sensor_4	T50 LPT outlet temp	37	100.0	COMPRESSOR	859
+compressor	FD003	sensor_4	T50 LPT outlet temp	37	100.0	BLADE	673
+compressor	FD003	sensor_4	T50 LPT outlet temp	37	100.0	BLADES	148
+compressor	FD003	sensor_4	T50 LPT outlet temp	37	100.0	ENGINE	135
+compressor	FD003	sensor_4	T50 LPT outlet temp	37	100.0	BEARING	85
+compressor	FD003	sensor_15	BPR bypass ratio	33	100.0	COMPRESSOR	859
+compressor	FD003	sensor_15	BPR bypass ratio	33	100.0	BLADE	673
+compressor	FD003	sensor_15	BPR bypass ratio	33	100.0	BLADES	148
+compressor	FD003	sensor_15	BPR bypass ratio	33	100.0	ENGINE	135
+compressor	FD003	sensor_15	BPR bypass ratio	33	100.0	BEARING	85
+compressor	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	COMPRESSOR	859
+compressor	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	BLADE	673
+compressor	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	BLADES	148
+compressor	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	ENGINE	135
+compressor	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	BEARING	85
+compressor	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	COMPRESSOR	859
+compressor	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	BLADE	673
+compressor	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	BLADES	148
+compressor	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	ENGINE	135
+compressor	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	BEARING	85
+compressor	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	COMPRESSOR	859
+compressor	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	BLADE	673
+compressor	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	BLADES	148
+compressor	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	ENGINE	135
+compressor	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	BEARING	85
+compressor	FD003	sensor_3	T30 HPC outlet temp	21	86.0	COMPRESSOR	859
+compressor	FD003	sensor_3	T30 HPC outlet temp	21	86.0	BLADE	673
+compressor	FD003	sensor_3	T30 HPC outlet temp	21	86.0	BLADES	148
+compressor	FD003	sensor_3	T30 HPC outlet temp	21	86.0	ENGINE	135
+compressor	FD003	sensor_3	T30 HPC outlet temp	21	86.0	BEARING	85
+compressor	FD003	sensor_2	T24 LPC outlet temp	15	95.0	COMPRESSOR	859
+compressor	FD003	sensor_2	T24 LPC outlet temp	15	95.0	BLADE	673
+compressor	FD003	sensor_2	T24 LPC outlet temp	15	95.0	BLADES	148
+compressor	FD003	sensor_2	T24 LPC outlet temp	15	95.0	ENGINE	135
+compressor	FD003	sensor_2	T24 LPC outlet temp	15	95.0	BEARING	85
+compressor	FD004	sensor_14	NRc corrected core speed	76	83.9	COMPRESSOR	859
+compressor	FD004	sensor_14	NRc corrected core speed	76	83.9	BLADE	673
+compressor	FD004	sensor_14	NRc corrected core speed	76	83.9	BLADES	148
+compressor	FD004	sensor_14	NRc corrected core speed	76	83.9	ENGINE	135
+compressor	FD004	sensor_14	NRc corrected core speed	76	83.9	BEARING	85
+compressor	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	COMPRESSOR	859
+compressor	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	BLADE	673
+compressor	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	BLADES	148
+compressor	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	ENGINE	135
+compressor	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	BEARING	85
+compressor	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	COMPRESSOR	859
+compressor	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	BLADE	673
+compressor	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	BLADES	148
+compressor	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	ENGINE	135
+compressor	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	BEARING	85
+compressor	FD004	sensor_9	Nc core speed	73	79.9	COMPRESSOR	859
+compressor	FD004	sensor_9	Nc core speed	73	79.9	BLADE	673
+compressor	FD004	sensor_9	Nc core speed	73	79.9	BLADES	148
+compressor	FD004	sensor_9	Nc core speed	73	79.9	ENGINE	135
+compressor	FD004	sensor_9	Nc core speed	73	79.9	BEARING	85
+compressor	FD004	sensor_13	NRf corrected fan speed	60	76.3	COMPRESSOR	859
+compressor	FD004	sensor_13	NRf corrected fan speed	60	76.3	BLADE	673
+compressor	FD004	sensor_13	NRf corrected fan speed	60	76.3	BLADES	148
+compressor	FD004	sensor_13	NRf corrected fan speed	60	76.3	ENGINE	135
+compressor	FD004	sensor_13	NRf corrected fan speed	60	76.3	BEARING	85
+compressor	FD004	sensor_8	Nf fan speed	59	76.3	COMPRESSOR	859
+compressor	FD004	sensor_8	Nf fan speed	59	76.3	BLADE	673
+compressor	FD004	sensor_8	Nf fan speed	59	76.3	BLADES	148
+compressor	FD004	sensor_8	Nf fan speed	59	76.3	ENGINE	135
+compressor	FD004	sensor_8	Nf fan speed	59	76.3	BEARING	85
+compressor	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	COMPRESSOR	859
+compressor	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	BLADE	673
+compressor	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	BLADES	148
+compressor	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	ENGINE	135
+compressor	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	BEARING	85
+compressor	FD004	sensor_15	BPR bypass ratio	42	99.6	COMPRESSOR	859
+compressor	FD004	sensor_15	BPR bypass ratio	42	99.6	BLADE	673
+compressor	FD004	sensor_15	BPR bypass ratio	42	99.6	BLADES	148
+compressor	FD004	sensor_15	BPR bypass ratio	42	99.6	ENGINE	135
+compressor	FD004	sensor_15	BPR bypass ratio	42	99.6	BEARING	85
+compressor	FD004	sensor_4	T50 LPT outlet temp	32	99.6	COMPRESSOR	859
+compressor	FD004	sensor_4	T50 LPT outlet temp	32	99.6	BLADE	673
+compressor	FD004	sensor_4	T50 LPT outlet temp	32	99.6	BLADES	148
+compressor	FD004	sensor_4	T50 LPT outlet temp	32	99.6	ENGINE	135
+compressor	FD004	sensor_4	T50 LPT outlet temp	32	99.6	BEARING	85
+compressor	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	COMPRESSOR	859
+compressor	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	BLADE	673
+compressor	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	BLADES	148
+compressor	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	ENGINE	135
+compressor	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	BEARING	85
+compressor	FD004	sensor_3	T30 HPC outlet temp	17	75.9	COMPRESSOR	859
+compressor	FD004	sensor_3	T30 HPC outlet temp	17	75.9	BLADE	673
+compressor	FD004	sensor_3	T30 HPC outlet temp	17	75.9	BLADES	148
+compressor	FD004	sensor_3	T30 HPC outlet temp	17	75.9	ENGINE	135
+compressor	FD004	sensor_3	T30 HPC outlet temp	17	75.9	BEARING	85
+compressor	FD004	sensor_2	T24 LPC outlet temp	12	61.4	COMPRESSOR	859
+compressor	FD004	sensor_2	T24 LPC outlet temp	12	61.4	BLADE	673
+compressor	FD004	sensor_2	T24 LPC outlet temp	12	61.4	BLADES	148
+compressor	FD004	sensor_2	T24 LPC outlet temp	12	61.4	ENGINE	135
+compressor	FD004	sensor_2	T24 LPC outlet temp	12	61.4	BEARING	85
+compressor	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	COMPRESSOR	859
+compressor	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	BLADE	673
+compressor	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	BLADES	148
+compressor	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	ENGINE	135
+compressor	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	BEARING	85
+compressor	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	COMPRESSOR	859
+compressor	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	BLADE	673
+compressor	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	BLADES	148
+compressor	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	ENGINE	135
+compressor	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	BEARING	85
+fan	FD003	sensor_14	NRc corrected core speed	78	85.0	BLADE	209
+fan	FD003	sensor_14	NRc corrected core speed	78	85.0	FAN BLADE	188
+fan	FD003	sensor_14	NRc corrected core speed	78	85.0	SPACER	74
+fan	FD003	sensor_14	NRc corrected core speed	78	85.0	SHIM	70
+fan	FD003	sensor_14	NRc corrected core speed	78	85.0	FAN	61
+fan	FD003	sensor_9	Nc core speed	75	86.0	BLADE	209
+fan	FD003	sensor_9	Nc core speed	75	86.0	FAN BLADE	188
+fan	FD003	sensor_9	Nc core speed	75	86.0	SPACER	74
+fan	FD003	sensor_9	Nc core speed	75	86.0	SHIM	70
+fan	FD003	sensor_9	Nc core speed	75	86.0	FAN	61
+fan	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	BLADE	209
+fan	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	FAN BLADE	188
+fan	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	SPACER	74
+fan	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	SHIM	70
+fan	FD003	sensor_12	phi fuel flow / Ps30	71	100.0	FAN	61
+fan	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	BLADE	209
+fan	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	FAN BLADE	188
+fan	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	SPACER	74
+fan	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	SHIM	70
+fan	FD003	sensor_7	P30 HPC outlet pressure	54	100.0	FAN	61
+fan	FD003	sensor_8	Nf fan speed	52	91.0	BLADE	209
+fan	FD003	sensor_8	Nf fan speed	52	91.0	FAN BLADE	188
+fan	FD003	sensor_8	Nf fan speed	52	91.0	SPACER	74
+fan	FD003	sensor_8	Nf fan speed	52	91.0	SHIM	70
+fan	FD003	sensor_8	Nf fan speed	52	91.0	FAN	61
+fan	FD003	sensor_13	NRf corrected fan speed	51	87.0	BLADE	209
+fan	FD003	sensor_13	NRf corrected fan speed	51	87.0	FAN BLADE	188
+fan	FD003	sensor_13	NRf corrected fan speed	51	87.0	SPACER	74
+fan	FD003	sensor_13	NRf corrected fan speed	51	87.0	SHIM	70
+fan	FD003	sensor_13	NRf corrected fan speed	51	87.0	FAN	61
+fan	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	BLADE	209
+fan	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	FAN BLADE	188
+fan	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	SPACER	74
+fan	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	SHIM	70
+fan	FD003	sensor_11	Ps30 HPC static pressure	47	100.0	FAN	61
+fan	FD003	sensor_4	T50 LPT outlet temp	37	100.0	BLADE	209
+fan	FD003	sensor_4	T50 LPT outlet temp	37	100.0	FAN BLADE	188
+fan	FD003	sensor_4	T50 LPT outlet temp	37	100.0	SPACER	74
+fan	FD003	sensor_4	T50 LPT outlet temp	37	100.0	SHIM	70
+fan	FD003	sensor_4	T50 LPT outlet temp	37	100.0	FAN	61
+fan	FD003	sensor_15	BPR bypass ratio	33	100.0	BLADE	209
+fan	FD003	sensor_15	BPR bypass ratio	33	100.0	FAN BLADE	188
+fan	FD003	sensor_15	BPR bypass ratio	33	100.0	SPACER	74
+fan	FD003	sensor_15	BPR bypass ratio	33	100.0	SHIM	70
+fan	FD003	sensor_15	BPR bypass ratio	33	100.0	FAN	61
+fan	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	BLADE	209
+fan	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	FAN BLADE	188
+fan	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	SPACER	74
+fan	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	SHIM	70
+fan	FD003	sensor_21	W32 LPT coolant bleed	30	98.0	FAN	61
+fan	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	BLADE	209
+fan	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	FAN BLADE	188
+fan	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	SPACER	74
+fan	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	SHIM	70
+fan	FD003	sensor_17	htBleed bleed enthalpy	27	91.0	FAN	61
+fan	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	BLADE	209
+fan	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	FAN BLADE	188
+fan	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	SPACER	74
+fan	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	SHIM	70
+fan	FD003	sensor_20	W31 HPT coolant bleed	26	94.0	FAN	61
+fan	FD003	sensor_3	T30 HPC outlet temp	21	86.0	BLADE	209
+fan	FD003	sensor_3	T30 HPC outlet temp	21	86.0	FAN BLADE	188
+fan	FD003	sensor_3	T30 HPC outlet temp	21	86.0	SPACER	74
+fan	FD003	sensor_3	T30 HPC outlet temp	21	86.0	SHIM	70
+fan	FD003	sensor_3	T30 HPC outlet temp	21	86.0	FAN	61
+fan	FD003	sensor_2	T24 LPC outlet temp	15	95.0	BLADE	209
+fan	FD003	sensor_2	T24 LPC outlet temp	15	95.0	FAN BLADE	188
+fan	FD003	sensor_2	T24 LPC outlet temp	15	95.0	SPACER	74
+fan	FD003	sensor_2	T24 LPC outlet temp	15	95.0	SHIM	70
+fan	FD003	sensor_2	T24 LPC outlet temp	15	95.0	FAN	61
+fan	FD004	sensor_14	NRc corrected core speed	76	83.9	BLADE	209
+fan	FD004	sensor_14	NRc corrected core speed	76	83.9	FAN BLADE	188
+fan	FD004	sensor_14	NRc corrected core speed	76	83.9	SPACER	74
+fan	FD004	sensor_14	NRc corrected core speed	76	83.9	SHIM	70
+fan	FD004	sensor_14	NRc corrected core speed	76	83.9	FAN	61
+fan	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	BLADE	209
+fan	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	FAN BLADE	188
+fan	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	SPACER	74
+fan	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	SHIM	70
+fan	FD004	sensor_7	P30 HPC outlet pressure	74	53.0	FAN	61
+fan	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	BLADE	209
+fan	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	FAN BLADE	188
+fan	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	SPACER	74
+fan	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	SHIM	70
+fan	FD004	sensor_12	phi fuel flow / Ps30	73	63.9	FAN	61
+fan	FD004	sensor_9	Nc core speed	73	79.9	BLADE	209
+fan	FD004	sensor_9	Nc core speed	73	79.9	FAN BLADE	188
+fan	FD004	sensor_9	Nc core speed	73	79.9	SPACER	74
+fan	FD004	sensor_9	Nc core speed	73	79.9	SHIM	70
+fan	FD004	sensor_9	Nc core speed	73	79.9	FAN	61
+fan	FD004	sensor_13	NRf corrected fan speed	60	76.3	BLADE	209
+fan	FD004	sensor_13	NRf corrected fan speed	60	76.3	FAN BLADE	188
+fan	FD004	sensor_13	NRf corrected fan speed	60	76.3	SPACER	74
+fan	FD004	sensor_13	NRf corrected fan speed	60	76.3	SHIM	70
+fan	FD004	sensor_13	NRf corrected fan speed	60	76.3	FAN	61
+fan	FD004	sensor_8	Nf fan speed	59	76.3	BLADE	209
+fan	FD004	sensor_8	Nf fan speed	59	76.3	FAN BLADE	188
+fan	FD004	sensor_8	Nf fan speed	59	76.3	SPACER	74
+fan	FD004	sensor_8	Nf fan speed	59	76.3	SHIM	70
+fan	FD004	sensor_8	Nf fan speed	59	76.3	FAN	61
+fan	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	BLADE	209
+fan	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	FAN BLADE	188
+fan	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	SPACER	74
+fan	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	SHIM	70
+fan	FD004	sensor_11	Ps30 HPC static pressure	45	100.0	FAN	61
+fan	FD004	sensor_15	BPR bypass ratio	42	99.6	BLADE	209
+fan	FD004	sensor_15	BPR bypass ratio	42	99.6	FAN BLADE	188
+fan	FD004	sensor_15	BPR bypass ratio	42	99.6	SPACER	74
+fan	FD004	sensor_15	BPR bypass ratio	42	99.6	SHIM	70
+fan	FD004	sensor_15	BPR bypass ratio	42	99.6	FAN	61
+fan	FD004	sensor_4	T50 LPT outlet temp	32	99.6	BLADE	209
+fan	FD004	sensor_4	T50 LPT outlet temp	32	99.6	FAN BLADE	188
+fan	FD004	sensor_4	T50 LPT outlet temp	32	99.6	SPACER	74
+fan	FD004	sensor_4	T50 LPT outlet temp	32	99.6	SHIM	70
+fan	FD004	sensor_4	T50 LPT outlet temp	32	99.6	FAN	61
+fan	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	BLADE	209
+fan	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	FAN BLADE	188
+fan	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	SPACER	74
+fan	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	SHIM	70
+fan	FD004	sensor_17	htBleed bleed enthalpy	19	86.3	FAN	61
+fan	FD004	sensor_3	T30 HPC outlet temp	17	75.9	BLADE	209
+fan	FD004	sensor_3	T30 HPC outlet temp	17	75.9	FAN BLADE	188
+fan	FD004	sensor_3	T30 HPC outlet temp	17	75.9	SPACER	74
+fan	FD004	sensor_3	T30 HPC outlet temp	17	75.9	SHIM	70
+fan	FD004	sensor_3	T30 HPC outlet temp	17	75.9	FAN	61
+fan	FD004	sensor_2	T24 LPC outlet temp	12	61.4	BLADE	209
+fan	FD004	sensor_2	T24 LPC outlet temp	12	61.4	FAN BLADE	188
+fan	FD004	sensor_2	T24 LPC outlet temp	12	61.4	SPACER	74
+fan	FD004	sensor_2	T24 LPC outlet temp	12	61.4	SHIM	70
+fan	FD004	sensor_2	T24 LPC outlet temp	12	61.4	FAN	61
+fan	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	BLADE	209
+fan	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	FAN BLADE	188
+fan	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	SPACER	74
+fan	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	SHIM	70
+fan	FD004	sensor_21	W32 LPT coolant bleed	10	40.2	FAN	61
+fan	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	BLADE	209
+fan	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	FAN BLADE	188
+fan	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	SPACER	74
+fan	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	SHIM	70
+fan	FD004	sensor_20	W31 HPT coolant bleed	9	36.5	FAN	61

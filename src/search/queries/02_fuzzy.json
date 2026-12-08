@@ -1,0 +1,15 @@
+{
+  "query": {
+    "multi_match": {
+      "query": "turbin blaed",
+      "fields": [
+        "part_name^2",
+        "narrative"
+      ],
+      "fuzziness": "AUTO",
+      "operator": "and",
+      "analyzer": "aviation_index"
+    }
+  },
+  "size": 10
+}

@@ -1,0 +1,34 @@
+{
+  "question": "Synonyms: HPT also finds 'high pressure turbine' written out in full.",
+  "total_hits": 584,
+  "top_hits": [
+    {
+      "report_id": "UALA2011101205548",
+      "report_year": 2011,
+      "engine_section": "other_engine",
+      "part_name": "ACTUATOR",
+      "part_condition": "MALFUNCTIONED",
+      "found_phase": "unknown",
+      "narrative": "TURB CASE COOL HPT R RIGHT ENGINE HIGH PRESSURE TURBINE (HPT) CASE COOLING ACTUATOR IS STUCK OR REVERTED TO ITS FAIL-SAFE POSITION."
+    },
+    {
+      "report_id": "UALA2013060703977",
+      "report_year": 2013,
+      "engine_section": "other_engine",
+      "part_name": "CONNECTOR",
+      "part_condition": "DIRTY",
+      "found_phase": "unknown",
+      "narrative": "TURBINE CASE COOL HPT R RT ENGINE HIGH PRESSURE TURBINE (HPT) CASE COOLING ACTUATOR IS STUCK OR REVERTED TO ITS FAIL-SAFE POSITION.  CLEANED ELEC CONNECTOR ON T"
+    },
+    {
+      "report_id": "AU510002060",
+      "report_year": 2005,
+      "engine_section": "turbine",
+      "part_name": "SHROUD",
+      "part_condition": "FAILED",
+      "found_phase": "inspection",
+      "narrative": "(AUS) LT ENGINE FAILED TO START.  INVESTIGATION FOUND ENGINE SEIZED AND A SMALL AMOUNT OF DEBRIS IN THE TAILPIPE.  BOROSCOPE INSPECTION FOUND DAMAGE TO HIGH PRE"
+    }
+  ],
+  "aggregations": {}
+}

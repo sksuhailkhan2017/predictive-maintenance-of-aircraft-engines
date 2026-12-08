@@ -1,0 +1,80 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "number_of_replicas": 0,
+    "analysis": {
+      "filter": {
+        "english_stem": {
+          "type": "stemmer",
+          "language": "english"
+        },
+        "aviation_synonyms": {
+          "type": "synonym_graph",
+          "synonyms": [
+            "eng, engine",
+            "acft, aircraft",
+            "egt, exhaust gas temperature",
+            "assy, assembly",
+            "insp, inspection",
+            "fcu, fuel control unit",
+            "hpc, high pressure compressor",
+            "lpc, low pressure compressor",
+            "hpt, high pressure turbine",
+            "lpt, low pressure turbine",
+            "ifsd, in flight shutdown",
+            "fod, foreign object damage",
+            "vib, vibs, vibration",
+            "brg, bearing",
+            "bld, blds, blade",
+            "turb, turbine",
+            "compr, compressor"
+          ]
+        }
+      },
+      "analyzer": {
+        "aviation_text": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": ["lowercase", "asciifolding", "english_stem"]
+        },
+        "aviation_search": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": ["lowercase", "asciifolding", "aviation_synonyms", "english_stem"]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "report_id": {"type": "keyword"},
+      "difficulty_date": {"type": "date", "format": "yyyy-MM-dd"},
+      "report_year": {"type": "integer"},
+      "jasc_code": {"type": "keyword"},
+      "engine_section": {"type": "keyword"},
+      "aircraft_make": {"type": "keyword"},
+      "aircraft_model": {"type": "keyword"},
+      "engine_make": {"type": "keyword"},
+      "engine_model": {"type": "keyword"},
+      "part_name": {
+        "type": "text",
+        "analyzer": "aviation_text",
+        "search_analyzer": "aviation_search",
+        "fields": {"raw": {"type": "keyword"}}
+      },
+      "part_condition": {"type": "keyword"},
+      "part_location": {"type": "text", "analyzer": "aviation_text"},
+      "part_total_time": {"type": "float"},
+      "found_phase": {"type": "keyword"},
+      "stage_code": {"type": "keyword"},
+      "nature_of_condition": {"type": "keyword"},
+      "precaution_code": {"type": "keyword"},
+      "narrative": {
+        "type": "text",
+        "analyzer": "aviation_text",
+        "search_analyzer": "aviation_search"
+      }
+    }
+  }
+}

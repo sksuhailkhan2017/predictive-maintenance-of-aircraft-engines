@@ -1,0 +1,8 @@
+{
+  "question": "Baseline: narratives containing the token HPT, searched without the synonym list.",
+  "body": {
+    "track_total_hits": true,
+    "size": 3,
+    "query": {"match": {"narrative": {"query": "HPT", "analyzer": "aviation_text"}}}
+  }
+}

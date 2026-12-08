@@ -1,0 +1,34 @@
+{
+  "question": "Baseline: narratives containing the token HPT, searched without the synonym list.",
+  "total_hits": 477,
+  "top_hits": [
+    {
+      "report_id": "UALA2012121407215",
+      "report_year": 2012,
+      "engine_section": "other_engine",
+      "part_name": "ACTUATOR",
+      "part_condition": "FAULTY",
+      "found_phase": "ground",
+      "narrative": "\"TURB CASE COOL HPT L\".   REMOVED AND REPLACED NUMBER 1 ENGINE TCC ACTUATOR PER MM, HPT CABLE PER MM &0 HPT VALVE PER MM.  CREATED SMC ITEM FOR RIG CHECK OF THE"
+    },
+    {
+      "report_id": "UALA2012012400496",
+      "report_year": 2012,
+      "engine_section": "other_engine",
+      "part_name": "VALVE",
+      "part_condition": "FAILED",
+      "found_phase": "unknown",
+      "narrative": "NR 2 ENG TCC HPT VALVE BUTTERFLY IS NOT CLOSED AT THE RIG POSITION.  CONTINUE REMOVAL OF NR 2 ENG TCC HPT AIR VALVE.  FOUND TCC HPT VALVE FAILED.  RPLC'D VALVE "
+    },
+    {
+      "report_id": "CA150904006",
+      "report_year": 2015,
+      "engine_section": "turbine",
+      "part_name": "BLADE",
+      "part_condition": "FAILED",
+      "found_phase": "unknown",
+      "narrative": "(CAN) ENGINE REMOVED FOR INTERSTAGE TURBINE TEMPERATURE (ITT) EXCEEDANCE FOUND HPT STAGE 2 VANES FAILURE DURING MODULE DISASSEMBLY. THE FAILED HPT STAGE 2 VANES"
+    }
+  ],
+  "aggregations": {}
+}

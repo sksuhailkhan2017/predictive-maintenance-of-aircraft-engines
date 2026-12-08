@@ -1,0 +1,88 @@
+{
+  "question": "Which words are unusually common in compressor reports found in flight, compared with all compressor reports?",
+  "total_hits": 1560,
+  "top_hits": [],
+  "aggregations": {
+    "sample": {
+      "doc_count": 1560,
+      "words": {
+        "doc_count": 1560,
+        "bg_count": 3192,
+        "buckets": [
+          {
+            "key": "takeoff",
+            "doc_count": 365,
+            "score": 0.1850732431806034,
+            "bg_count": 417
+          },
+          {
+            "key": "stall",
+            "doc_count": 591,
+            "score": 0.18465927203650728,
+            "bg_count": 813
+          },
+          {
+            "key": "climb",
+            "doc_count": 266,
+            "score": 0.13781340305490575,
+            "bg_count": 301
+          },
+          {
+            "key": "crew",
+            "doc_count": 314,
+            "score": 0.12778199356590433,
+            "bg_count": 393
+          },
+          {
+            "key": "power",
+            "doc_count": 320,
+            "score": 0.11929603902848047,
+            "bg_count": 414
+          },
+          {
+            "key": "land",
+            "doc_count": 350,
+            "score": 0.11178232774628011,
+            "bg_count": 478
+          },
+          {
+            "key": "vibrat",
+            "doc_count": 254,
+            "score": 0.08606648103028196,
+            "bg_count": 340
+          },
+          {
+            "key": "cruis",
+            "doc_count": 127,
+            "score": 0.07765285996055228,
+            "bg_count": 133
+          },
+          {
+            "key": "flight",
+            "doc_count": 336,
+            "score": 0.0738313609467456,
+            "bg_count": 512
+          },
+          {
+            "key": "at",
+            "doc_count": 643,
+            "score": 0.07028940912632396,
+            "bg_count": 1124
+          },
+          {
+            "key": "normal",
+            "doc_count": 253,
+            "score": 0.06974476118866262,
+            "bg_count": 362
+          },
+          {
+            "key": "shutdown",
+            "doc_count": 190,
+            "score": 0.06913294521855316,
+            "bg_count": 248
+          }
+        ]
+      }
+    }
+  }
+}

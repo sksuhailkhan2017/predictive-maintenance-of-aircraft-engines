@@ -1,0 +1,12 @@
+{
+  "question": "How many narratives mention a compressor stall, and in which phase was it found?",
+  "body": {
+    "track_total_hits": true,
+    "size": 3,
+    "query": {"match_phrase": {"narrative": "compressor stall"}},
+    "aggs": {
+      "by_phase": {"terms": {"field": "found_phase", "size": 4}},
+      "by_action": {"terms": {"field": "precaution_code", "size": 5}}
+    }
+  }
+}
